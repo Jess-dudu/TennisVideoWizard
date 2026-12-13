@@ -12,6 +12,7 @@ dependencies = [
     "scipy>=1.16.1",
     "torch-dct>=0.1.6",
     "ultralytics>=8.3.217",
+    "lightning[pytorch-extra]>=2.5.4",
 ]
 
 [dependency-groups]
